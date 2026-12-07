@@ -1,6 +1,6 @@
 (export (version D)
   (design
-    (source C:/Users/woodd/OneDrive/Documents/GitHub/mooncake-addon/mooncake.sch)
+    (source mooncake.sch)
     (date "5/31/2018 9:16:18 PM")
     (tool "Eeschema 4.0.7")
     (sheet (number 1) (name /) (tstamps /)
@@ -233,7 +233,7 @@
         (pin (num 2) (name ~) (type passive)))))
   (libraries
     (library (logical badgelife_shitty_connector)
-      (uri C:\Users\woodd\OneDrive\Documents\GitHub\mrmeeseeks-addon\lib\badgelife_shitty_connector.lib))
+      (uri lib\badgelife_shitty_connector.lib))
     (library (logical microchip)
       (uri "C:\\Program Files\\KiCad\\share\\kicad\\library\\microchip.lib"))
     (library (logical device)
